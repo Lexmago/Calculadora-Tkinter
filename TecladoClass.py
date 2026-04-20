@@ -9,15 +9,15 @@ class Teclado():
     def __init__(self, window):
         self.window = window
         self.window.title("--- Calculadora ---")
-        self.window.geometry("500x460")
+        self.window.geometry("500x550")
         self.window.resizable(False, False)
         self.window.configure(bg="cadetblue")
 
         self.frame = tk.Frame(self.window, bg="cadetblue")
-        self.frame.grid(row=0, column=0, padx=10, pady=10, sticky='s')
+        self.frame.grid(row=1, column=0, padx=10, pady=20, sticky='s')
 
         self.display = tk.Frame(self.window, bg='white', width=442, height=80)
-        self.display.grid(row=0, column=0, padx=10, pady=28, sticky='n')
+        self.display.grid(row=0, column=0, padx=10, pady=20, sticky='n')
         self.display.grid_propagate(False)
 
         self.fuente = ("Helvetica", 20)
@@ -63,7 +63,8 @@ class Teclado():
         self.btncero.grid(row=3, column=1, padx=5, pady=5)
         self.btnsqr.grid(row=3, column=0, padx=5, pady=5)
 
-        self.window.grid_rowconfigure(0, weight=1)
+        self.window.grid_rowconfigure(0, weight=0)
+        self.window.grid_rowconfigure(1, weight=1)
         self.window.grid_columnconfigure(0, weight=1)
 
         self.display_current_value = '0' # --El valor que se muestra en el Display de la calculadora--
