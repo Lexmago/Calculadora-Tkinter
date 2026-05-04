@@ -13,4 +13,4 @@ Es necesario estar en la ruta de la carpeta del repositorio.
 
 Se propone mas texto para un nuevo PR...
 
-Nueva info
+Nueva informacion
